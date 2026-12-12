@@ -30,12 +30,12 @@ The shell operates on a continuous **Read-Eval-Print Loop (REPL)**:
 
 ### Compilation
 ```bash
-gcc -Wall -Wextra -O2 FinalShell.c -o finalshell
+gcc -Wall -Wextra -O2 picoshell.c -o picoshell
 ```
 
 ### Running the Shell
 ```bash
-./finalshell
+./picoshell
 ```
 
 ## Usage Examples
